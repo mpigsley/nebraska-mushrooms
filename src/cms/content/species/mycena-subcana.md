@@ -13,6 +13,7 @@ tags:
 references:
   - 'Mycena subcana A.H. Sm., North American species of Mycena: 73 (1947) [MB#288548]'
   - '"North American species of Mycena." p. 39, 66, 73, 74, 75, 76, 397. In the digital collection University of Michigan Herbarium Fungus Monographs. https://name.umdl.umich.edu/agk0806.0001.001. University of Michigan Library Digital Collections. Accessed December 4, 2026.'
+  - 'Perry, B. A. (2002). A taxonomic investigation of Mycena in California (Doctoral dissertation, San Francisco State University). Accessed December 4th, 2026 at https://mykoweb.com/systematics/literature/MYCENA%20%20in%20California.pdf'
 taxonomy:
   - Life
   - Fungi
