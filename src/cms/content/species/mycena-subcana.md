@@ -10,6 +10,8 @@ tags:
   - spring
   - agaric
   - substrate-wood
+references:
+  - '"North American species of Mycena." In the digital collection University of Michigan Herbarium Fungus Monographs. https://name.umdl.umich.edu/agk0806.0001.001. University of Michigan Library Digital Collections. Accessed December 4, 2026.'
 taxonomy:
   - Life
   - Fungi
