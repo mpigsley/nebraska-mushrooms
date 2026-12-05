@@ -16,6 +16,7 @@ references:
   - 'Perry, B. A. (2002). A taxonomic investigation of Mycena in California (Doctoral dissertation, San Francisco State University). Accessed December 4th, 2026 at https://mykoweb.com/systematics/literature/MYCENA%20%20in%20California.pdf'
   - 'IndexFungorum (2026). Published on the Internet https://www.indexfungorum.org, The Royal Botanic Gardens, Kew. [Retrieved 4 December 2026]. https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=288548'
   - 'Wei, R., Ge, Y., Qi, L., Han, M., Zeng, H., Hu, Y., Zou, L., Cheng, X., Wu, X., & Na, Q. (2024). Revealing Brownish Mycena Diversity in China: New Discoveries and Taxonomic Insights. Journal of Fungi, 10(6), 439. https://doi.org/10.3390/jof10060439'
+  - 'North American Mycological Assocation. (2025, February 1). Mycena and allied genera - how to know the mycenoid fungi [Video]. YouTube. https://youtu.be/F2rmpUkuxl4?is=xKOrfTpsVkLRDx_m'
 taxonomy:
   - Life
   - Fungi
